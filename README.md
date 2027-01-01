@@ -51,4 +51,4 @@ MySQL · MySQL Workbench · Power BI · Excel
 
 ## Author
 **Ismahane Bouabsa**, MBA student in Berlin, aspiring business analyst
-[LinkedIn](your-linkedin-link-here)
+(www.linkedin.com/in/ismahanebouabsa)
